@@ -1,0 +1,3 @@
+# Build / local logs (sources only in repo)
+*.ex5
+*.log
